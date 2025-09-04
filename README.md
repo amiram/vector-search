@@ -232,3 +232,4 @@ MIT License - see LICENSE file for details
 **Ready to explore the future of search?** 🚀
 
 Get started with `npm run dev` and open http://localhost:3000!# vector-search
+# vector-search
