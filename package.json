@@ -1,0 +1,35 @@
+{
+  "name": "vector-search-demo",
+  "version": "1.0.0",
+  "description": "MongoDB Atlas Vector Search demonstration with TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run server",
+    "server": "ts-node src/server.ts",
+    "frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run frontend\"",
+    "install-frontend": "cd frontend && npm install",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["mongodb", "vector-search", "atlas", "typescript", "embeddings"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "@faker-js/faker": "^8.3.1",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1",
+    "@xenova/transformers": "^2.6.2",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "concurrently": "^9.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "typescript": "^5.8.2",
+    "ts-node": "^10.9.1",
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17"
+  }
+}
